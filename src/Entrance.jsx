@@ -1,6 +1,14 @@
 /** Users can enter their name to receive a token from the API. */
 export default function Entrance() {
   // TODO: call signup when form is submitted
+  export default function Entrance() {
+    const {signup} = useAuth();
+
+    const speakName = (formData) => {
+      const name = formData.get("name");
+      signup({username: name});
+    }
+  };
 
   return (
     <>
